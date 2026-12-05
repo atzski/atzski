@@ -1,14 +1,8 @@
-<p align="center">
-  <img src="./banner.svg" alt="starz" width="100%">
-</p>
+<a href="https://github.com/atzski/ibox"><img src="./profile.svg" alt="starz - Project : iBox" width="100%"></a>
 
 <p align="center">
   I build things for people who love games.
 </p>
-
-<br>
-
-<a href="https://github.com/atzski/ibox"><img src="./ibox.svg" alt="Project : iBox" width="100%"></a>
 
 <sub>Your games, back on the shelf. A game library for PC and console games on Windows (Steam Deck in preview), with real 3D game cases, controller support and one-click emulator setup.</sub>
 <br><br>
